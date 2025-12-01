@@ -1,0 +1,80 @@
+name: farmcare_mobile_demo
+description: "A modern Flutter agricultural marketplace app showcasing clean architecture and best practices."
+
+publish_to: 'none' # This is a demo project
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.9
+
+  # Internationalization
+  country_picker: ^2.0.27
+  intl: ^0.17.0
+
+  # Networking & API
+  dio: ^5.4.0
+  http: ^1.1.0
+
+  # Maps & Location
+  google_places_flutter: ^2.0.9
+  geocoding: ^3.0.0
+  google_maps_flutter: ^2.5.0
+  geolocator: ^10.1.0
+
+  # Video & Media
+  youtube_player_flutter: ^9.0.3
+
+  # State Management
+  provider: ^6.1.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+
+  # Utils & Utilities
+  url_launcher: ^6.1.12
+
+  # Payment Integration
+  pay_with_paystack: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting & Code Quality
+  flutter_lints: ^6.0.0
+
+  # Testing
+  mockito: ^5.4.2
+  build_runner: ^2.4.6
+  integration_test:
+    sdk: flutter
+  test: ^1.21.0
+  bloc_test: ^9.1.4
+  http_mock_adapter: ^0.6.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+
+  fonts:
+    - family: NeueHaasDisplay
+      fonts:
+        - asset: assets/fonts/NeueHaasDisplayRoman.ttf
+          weight: 400
+        - asset: assets/fonts/NeueHaasDisplayMediu.ttf
+          weight: 500
+        - asset: assets/fonts/NeueHaasDisplayBold.ttf
+          weight: 700
